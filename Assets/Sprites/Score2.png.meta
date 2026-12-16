@@ -1,0 +1,499 @@
+fileFormatVersion: 2
+guid: fbb9725243d909e32adade1855e1ebd2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8775261828029687007
+    second: Score2_0
+  - first:
+      213: 1688016083901950227
+    second: Score2_1
+  - first:
+      213: -6939477124657557038
+    second: Score2_2
+  - first:
+      213: 8262842164348317561
+    second: Score2_3
+  - first:
+      213: -1540863621791196000
+    second: Score2_4
+  - first:
+      213: 4930791137627844263
+    second: Score2_5
+  - first:
+      213: 5866924929859861212
+    second: Score2_6
+  - first:
+      213: -3659688277585126983
+    second: Score2_7
+  - first:
+      213: 3227617966541326151
+    second: Score2_8
+  - first:
+      213: 1342585545755634495
+    second: Score2_9
+  - first:
+      213: 5235702602331206124
+    second: Score2_10
+  - first:
+      213: -5236313510544999735
+    second: Score2_11
+  - first:
+      213: -683575615205631475
+    second: Score2_12
+  - first:
+      213: 8595080994802045557
+    second: Score2_13
+  - first:
+      213: 2463604013723030881
+    second: Score2_14
+  - first:
+      213: -5777666074096677356
+    second: Score2_15
+  - first:
+      213: -8576555166908819317
+    second: Score2_16
+  - first:
+      213: 6348000756095695072
+    second: Score2_17
+  - first:
+      213: 3254272444952964497
+    second: Score2_18
+  - first:
+      213: -6666759618550720738
+    second: Score2_19
+  - first:
+      213: 3783537229343601911
+    second: Score2_20
+  - first:
+      213: 1695146031143647942
+    second: Score2_21
+  - first:
+      213: 2210632311737826866
+    second: Score2_22
+  - first:
+      213: 3117633909914287624
+    second: Score2_23
+  - first:
+      213: -7508599580423630053
+    second: Score2_24
+  - first:
+      213: -8016176689775791852
+    second: Score2_25
+  - first:
+      213: -7443002811706105929
+    second: Score2_26
+  - first:
+      213: 686832421984109540
+    second: Score2_27
+  - first:
+      213: -4937614969327270282
+    second: Score2_28
+  - first:
+      213: -922604804570552843
+    second: Score2_29
+  - first:
+      213: 3384606140011902116
+    second: Score2_30
+  - first:
+      213: 2821956418206981280
+    second: Score2_31
+  - first:
+      213: 4724615008326773685
+    second: Score2_32
+  - first:
+      213: -4518748105291558832
+    second: Score2_33
+  - first:
+      213: 7738981150846903896
+    second: Score2_34
+  - first:
+      213: 1865601595543708524
+    second: Score2_35
+  - first:
+      213: -4878011907949470028
+    second: Score2_36
+  - first:
+      213: -4464988447283006788
+    second: Score2_37
+  - first:
+      213: 8681489356187821432
+    second: Score2_38
+  - first:
+      213: 5910912510397951286
+    second: Score2_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Score2_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 81
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bde395cd1083680800000000000000
+      internalID: -8775261828029687007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Score2_2
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 81
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d156d1725602bf90800000000000000
+      internalID: -6939477124657557038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Score2_4
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 65
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac50d723b0cd9ae0800000000000000
+      internalID: -1540863621791196000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Score2_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 65
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aea3fb4a60bd6440800000000000000
+      internalID: 4930791137627844263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Score2_6
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 49
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda3e20b3218b6150800000000000000
+      internalID: 5866924929859861212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Score2_8
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 49
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7474d5e907dcacc20800000000000000
+      internalID: 3227617966541326151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Score2_9
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 33
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ba657c072d1a210800000000000000
+      internalID: 1342585545755634495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Score2_11
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 33
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9caf267fa90e457b0800000000000000
+      internalID: -5236313510544999735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Score2_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 17
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a9c8689937386f0800000000000000
+      internalID: -683575615205631475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Score2_13
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57213e640acd74770800000000000000
+      internalID: 8595080994802045557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Score2_14
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 17
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16510393cca703220800000000000000
+      internalID: 2463604013723030881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7c470eefec06db9619cd7766b3363c70
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Score2_0: -8775261828029687007
+      Score2_1: 1688016083901950227
+      Score2_10: 5235702602331206124
+      Score2_11: -5236313510544999735
+      Score2_12: -683575615205631475
+      Score2_13: 8595080994802045557
+      Score2_14: 2463604013723030881
+      Score2_2: -6939477124657557038
+      Score2_3: 8262842164348317561
+      Score2_4: -1540863621791196000
+      Score2_5: 4930791137627844263
+      Score2_6: 5866924929859861212
+      Score2_7: -3659688277585126983
+      Score2_8: 3227617966541326151
+      Score2_9: 1342585545755634495
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
