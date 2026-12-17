@@ -91,18 +91,8 @@ public class CharacterMovementBehaviour : MonoBehaviour
     void SnapToGrid()
     {
         if (FacingDirection.y != 0)
-        {
-            transform.position = new(
-                (Math.Abs((int)transform.position.x) + .5f) * Math.Sign(transform.position.x),
-                transform.position.y
-            );
-        }
+            LevelManager.SnapToGrid(transform, snapY: false);
         else
-        {
-            transform.position = new(
-                transform.position.x,
-                (Math.Abs((int)transform.position.y) + .5f) * Math.Sign(transform.position.y)
-            );
-        }
+            LevelManager.SnapToGrid(transform, snapX: false);
     }
 }
