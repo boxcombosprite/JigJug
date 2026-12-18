@@ -20,6 +20,7 @@ public partial class LevelManager : MonoBehaviour
     Tile dugTileMask;
 
     bool digging = false;
+    const float epsilon = .05f;
 
     void Awake()
     {
@@ -79,6 +80,14 @@ public partial class LevelManager : MonoBehaviour
         transform.position = p;
     }
 
+    internal static bool IsOnYGrid(Transform transform) {
+        return Math.Abs(Math.Abs(transform.position.x - (int)transform.position.x) - .5f) <= epsilon;
+    }
+
+    internal static bool IsOnXGrid(Transform transform) {
+        return Math.Abs(Math.Abs(transform.position.y - (int)transform.position.y) - .5f) <= epsilon;
+    }
+    
     void DigCellAtPlayer()
     {
         Vector3 playerPos = player.gameObject.transform.position;

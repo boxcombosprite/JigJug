@@ -3,8 +3,6 @@ using System;
 
 public class CharacterMovementBehaviour : MonoBehaviour
 {
-    const float epsilon = .05f;
-
     Vector2 velocity;
     internal Vector2 FacingDirection { get; private set; } = Vector2.right;
 
@@ -30,12 +28,12 @@ public class CharacterMovementBehaviour : MonoBehaviour
     internal void Move(Vector2 inputDirection)
     {
         if ((inputDirection == Vector2.up || inputDirection == Vector2.down) &&
-            !IsOnYGrid())
+            !LevelManager.IsOnYGrid(transform))
         {
             MoveTowardsYGrid();
         }
         else if ((inputDirection == Vector2.right || inputDirection == Vector2.left) &&
-                 !IsOnXGrid())
+                 !LevelManager.IsOnXGrid(transform))
         {
             MoveTowardsXGrid();
         }
@@ -59,16 +57,6 @@ public class CharacterMovementBehaviour : MonoBehaviour
             spriteRenderer.transform.rotation = Quaternion.Euler(0, 0, -90 * dir);
         else
             spriteRenderer.transform.rotation = Quaternion.Euler(0, 0, 0);
-    }
-
-    bool IsOnYGrid()
-    {
-        return Math.Abs(Math.Abs(transform.position.x - (int)transform.position.x) - .5f) <= epsilon;
-    }
-
-    bool IsOnXGrid()
-    {
-        return Math.Abs(Math.Abs(transform.position.y - (int)transform.position.y) - .5f) <= epsilon;
     }
 
     void MoveInFacingDirection()
